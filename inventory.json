@@ -1,7 +1,7 @@
 {
   "dealership": "Pioneer Chrysler Jeep",
-  "generated_at": "2026-11-18T21:50:31",
-  "vehicle_count": 342,
+  "generated_at": "2026-12-10T18:57:43",
+  "vehicle_count": 334,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -46,35 +46,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Subaru Forester 2014 for salein Mission",
-      "vin": "JF2SJHPC4EH518076",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f62ccc6a865f.html",
-      "condition": "used",
-      "price": 15888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Dodge Challenger 2015 for salein Mission",
-      "vin": "2C3CDZFJ9FH722730",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/9d432355ecfd.html",
-      "condition": "used",
-      "price": 34900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Ford Mustang 2015 for salein Mission",
       "vin": "1FATP8UH1F5393662",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b3b8c49b35d8.html",
       "condition": "used",
       "price": 24888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Kia Soul 2015 for salein Mission",
-      "vin": "KNDJP3A50F7760554",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/af9607e457ec.html",
-      "condition": "used",
-      "price": 10800.0,
       "price_currency": "CAD"
     },
     {
@@ -94,33 +70,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Jeep Wrangler 2016 for salein Mission",
-      "vin": "1C4AJWAG4GL284743",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/51e4f6ad0d7a.html",
-      "condition": "used"
-    },
-    {
-      "name": "Kia Forte 2016 for salein Mission",
-      "vin": "KNAFX4A65G5464198",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/2bcf7ced2979.html",
-      "condition": "used",
-      "price": 9888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Nissan Versa Note 2016 for salein Mission",
       "vin": "3N1CE2CP7GL389822",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/6df279a73b9b.html",
       "condition": "used",
       "price": 12888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "RAM 3500 2016 for salein Mission",
-      "vin": "3C63R3DL0GG251235",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/7bde5ed819ed.html",
-      "condition": "used",
-      "price": 41888.0,
       "price_currency": "CAD"
     },
     {
@@ -172,11 +126,27 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Acura MDX 2018 for salein Mission",
+      "vin": "5J8YD4H45JL801434",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/004364893a43.html",
+      "condition": "used",
+      "price": 25888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Audi R8 2018 for salein Mission",
       "vin": "WUAVACFX3J7900086",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f0a2441d1411.html",
       "condition": "used",
       "price": 151888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "BMW X1 2018 for salein Mission",
+      "vin": "WBXHT3C33J3H30119",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/dff979457b51.html",
+      "condition": "used",
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
@@ -212,12 +182,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Dodge Charger 2018 for salein Mission",
-      "vin": "2C3CDXCT9JH126522",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/728f6585911f.html",
-      "condition": "used"
-    },
-    {
       "name": "Honda Civic 2018 for salein Mission",
       "vin": "2HGFC2F65JH009509",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/2e606863fddc.html",
@@ -239,14 +203,6 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/06b1801d339c.html",
       "condition": "used",
       "price": 21888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Kia Sportage 2018 for salein Mission",
-      "vin": "KNDPMCAC4J7304096",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/84e72dc5d6d4.html",
-      "condition": "used",
-      "price": 14850.0,
       "price_currency": "CAD"
     },
     {
@@ -294,14 +250,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "BMW X5 2019 for salein Mission",
-      "vin": "5UXCR6C54KLL08561",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/98211775b6eb.html",
-      "condition": "used",
-      "price": 31888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Chevrolet Blazer 2019 for salein Mission",
       "vin": "3GNKBCRSXKS694840",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/25ef9e0dc08e.html",
@@ -315,6 +263,28 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/bf77ca3f9682.html",
       "condition": "used",
       "price": 24995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2019 for salein Mission",
+      "vin": "KM8J3CAL4KU970706",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/d3ee8cf6a627.html",
+      "condition": "used"
+    },
+    {
+      "name": "Infiniti QX50 2019 for salein Mission",
+      "vin": "3PCAJ5M35KF147017",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/95d91f5b4d94.html",
+      "condition": "used",
+      "price": 22888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jaguar F-TYPE 2019 for salein Mission",
+      "vin": "SAJD51EE3KCK61347",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/7602215f9320.html",
+      "condition": "used",
+      "price": 48888.0,
       "price_currency": "CAD"
     },
     {
@@ -334,11 +304,51 @@
       "price_currency": "CAD"
     },
     {
+      "name": "RAM 3500 2019 for salein Mission",
+      "vin": "3C63R3GL7KG717859",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/250e5a5df45c.html",
+      "condition": "used",
+      "price": 35888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Camry 2019 for salein Mission",
+      "vin": "4T1B11HK8KU750349",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/9f545427eb9a.html",
+      "condition": "used",
+      "price": 20888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Jetta 2019 for salein Mission",
+      "vin": "3VWE57BU8KM011695",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/154a33fd1df7.html",
+      "condition": "used",
+      "price": 18888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Ford Escape 2020 for salein Mission",
+      "vin": "1FMCU9H67LUA03016",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f35b35702b16.html",
+      "condition": "used",
+      "price": 18095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Elantra 2020 for salein Mission",
       "vin": "KMHD84LF3LU101916",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/c3b39f6f70b8.html",
       "condition": "used",
       "price": 19888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Forte5 2020 for salein Mission",
+      "vin": "KNAF55AC7L5052862",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b2be628b2bc0.html",
+      "condition": "used",
+      "price": 20555.0,
       "price_currency": "CAD"
     },
     {
@@ -358,11 +368,27 @@
       "price_currency": "CAD"
     },
     {
-      "name": "RAM 1500 2020 for salein Mission",
-      "vin": "1C6SRFLT5LN143998",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/bf732af8f78d.html",
+      "name": "RAM 3500 2020 for salein Mission",
+      "vin": "3C63R3JL7LG278527",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/902f887edefa.html",
       "condition": "used",
-      "price": 39888.0,
+      "price": 71800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "GMC Sierra 3500 2021 for salein Mission",
+      "vin": "1GT49WEY3MF155234",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/50bfa4bbf2d3.html",
+      "condition": "used",
+      "price": 66800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Civic 2021 for salein Mission",
+      "vin": "2HGFC2F59MH016748",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/6c17419772c9.html",
+      "condition": "used",
+      "price": 25888.0,
       "price_currency": "CAD"
     },
     {
@@ -371,6 +397,14 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/a89f785e983d.html",
       "condition": "used",
       "price": 21850.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Venue 2021 for salein Mission",
+      "vin": "KMHRC8A32MU094818",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b5a9ebd897b9.html",
+      "condition": "used",
+      "price": 16888.0,
       "price_currency": "CAD"
     },
     {
@@ -390,11 +424,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Kia Seltos 2021 for salein Mission",
+      "vin": "KNDEUCAA5M7221853",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/d9452bd938b9.html",
+      "condition": "used",
+      "price": 23888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus NX 2021 for salein Mission",
+      "vin": "JTJGARDZ2M5024797",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/4557ee18c831.html",
+      "condition": "used",
+      "price": 30888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Lexus RX 2021 for salein Mission",
       "vin": "2T2YGMDA1MC057422",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/434eff48360b.html",
       "condition": "used",
       "price": 50888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Qashqai 2021 for salein Mission",
+      "vin": "JN1BJ1BW5MW448771",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/0794473dc4dd.html",
+      "condition": "used",
+      "price": 24888.0,
       "price_currency": "CAD"
     },
     {
@@ -430,6 +488,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Chevrolet Silverado 1500 2022 for salein Mission",
+      "vin": "1GCRDBEK1NZ628119",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/c738ca582232.html",
+      "condition": "used",
+      "price": 37888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Hyundai Tucson 2022 for salein Mission",
       "vin": "KM8JBCAE5NU048793",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/a2280e352b45.html",
@@ -443,6 +509,14 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b17c4622edd1.html",
       "condition": "used",
       "price": 28800.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mitsubishi Outlander 2022 for salein Mission",
+      "vin": "JA4J4UA8XNZ620100",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/95a170cd78a5.html",
+      "condition": "used",
+      "price": 25888.0,
       "price_currency": "CAD"
     },
     {
@@ -476,6 +550,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Hyundai Santa Fe 2023 for salein Mission",
+      "vin": "5NMS3DAJ9PH595276",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/8b4c99d4aa21.html",
+      "condition": "used",
+      "price": 30888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Jeep Wrangler 2023 for salein Mission",
       "vin": "1C4HJXEG5PW653042",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f00f0484bfa1.html",
@@ -492,6 +574,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Nissan Maxima 2023 for salein Mission",
+      "vin": "1N4AA6DV5PC509848",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/17a7048742ea.html",
+      "condition": "used",
+      "price": 26888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota RAV4 Prime 2023 for salein Mission",
       "vin": "JTMGB3FV7PD131099",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/29232988a693.html",
@@ -505,6 +595,14 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/ee80a9e42137.html",
       "condition": "used",
       "price": 47888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Audi Q5 2024 for salein Mission",
+      "vin": "WA1EAAFY8R2046323",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/3a60c1831409.html",
+      "condition": "used",
+      "price": 45888.0,
       "price_currency": "CAD"
     },
     {
@@ -548,11 +646,35 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mitsubishi Mirage 2024 for salein Mission",
+      "vin": "ML32AUHJ7RH016661",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/3b90bafaad8d.html",
+      "condition": "used",
+      "price": 16588.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2024 for salein Mission",
+      "vin": "3N1CN8EV5RL852106",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f58abf0e8713.html",
+      "condition": "used",
+      "price": 19888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Polestar Polestar 2 2024 for salein Mission",
       "vin": "YSMFD3KA6RL214061",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/0b9c7a6c8f72.html",
       "condition": "used",
       "price": 37888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Toyota Tundra 2024 for salein Mission",
+      "vin": "5TFLA5EC0RX028458",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/046b4cd06c1f.html",
+      "condition": "used",
+      "price": 54888.0,
       "price_currency": "CAD"
     },
     {
@@ -564,9 +686,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Toyota Corolla Cross 2025 for salein Mission",
-      "vin": "7MUAAABG6SV143073",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/788e4c41ab29.html",
+      "name": "Jeep Compass 2025 for salein Mission",
+      "vin": "3C4NJDFN8ST606665",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/a4e90b2e7cdf.html",
       "condition": "used",
       "price": 34888.0,
       "price_currency": "CAD"
@@ -577,6 +699,22 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/e25874fda6e6.html",
       "condition": "used",
       "price": 60888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Honda Accord Hybrid 2026 for salein Mission",
+      "vin": "1HGCY2F8XTA801775",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/37a72a336e6d.html",
+      "condition": "used",
+      "price": 51888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Cherokee 2026 for salein Mission",
+      "vin": "3C4PJMB28TT216042",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/4f02e5248cfd.html",
+      "condition": "used",
+      "price": 41995.0,
       "price_currency": "CAD"
     },
     {
@@ -604,12 +742,26 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Toyota Camry 2026 for salein Mission",
+      "vin": "4T1DAACK5TU697966",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/c523525c37f8.html",
+      "condition": "used",
+      "price": 42888.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Toyota Prius Plug-In Hybrid 2026 for salein Mission",
       "vin": "JTDACACU4T3077909",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/3903057b77bc.html",
       "condition": "used",
       "price": 39888.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen Tiguan 2026 for salein Mission",
+      "vin": "3VVER7RM0TM074032",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/5362ffa1b55a.html",
+      "condition": "used"
     },
     {
       "name": "Nash 22H ((RV)) 2016 for salein Mission",
@@ -794,26 +946,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2016 Jeep Wrangler Sport - Cruise Control - Removable Topin Mission",
-      "vin": "1C4AJWAG4GL284743",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/214838ffe220.html",
-      "year": 2016,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "used"
-    },
-    {
-      "name": "2016 Kia Forte LX - Bluetooth - SiriusXMin Mission",
-      "vin": "KNAFX4A65G5464198",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/3000d5c989d8.html",
-      "year": 2016,
-      "make": "Kia",
-      "model": "Forte",
-      "condition": "used",
-      "price": 9888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2016 Nash 22Hin Mission",
       "vin": "4N11H2223G0145617",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/20367dee8485.html",
@@ -880,15 +1012,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Dodge Charger R/T - Leather Seats - Cooled Seatsin Mission",
-      "vin": "2C3CDXCT9JH126522",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/2a0ae83b6646.html",
-      "year": 2018,
-      "make": "Dodge",
-      "model": "Charger",
-      "condition": "used"
-    },
-    {
       "name": "2018 Jeep Grand Cherokee Limited Uconnect 4 with 7?inch display!in Mission",
       "vin": "1C4RJFBG9JC243355",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/bfc6ea36a191.html",
@@ -897,17 +1020,6 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 21888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Kia Sportage LX AWD - Heated Seats - $107 B/Win Mission",
-      "vin": "KNDPMCAC4J7304096",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/0a9112f415d9.html",
-      "year": 2018,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 14850.0,
       "price_currency": "CAD"
     },
     {
@@ -933,15 +1045,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Toyota Tacoma Limited - Navigation - Sunroofin Mission",
-      "vin": "5TFGZ5AN9JX139371",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/7d074f098766.html",
-      "year": 2018,
-      "make": "Toyota",
-      "model": "Tacoma",
-      "condition": "used"
-    },
-    {
       "name": "2019 Audi RS 3 ",
       "vin": "WUABWGFF5KA902252",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/58b8d81fe32b.html",
@@ -964,28 +1067,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Infiniti QX50 ",
-      "vin": "3PCAJ5M35KF147017",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/95d91f5b4d94.html",
-      "year": 2019,
-      "make": "Infiniti",
-      "model": "QX50",
-      "condition": "used",
-      "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Jaguar F-TYPE ",
-      "vin": "SAJD51EE3KCK61347",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/7602215f9320.html",
-      "year": 2019,
-      "make": "Jaguar",
-      "model": "F-TYPE",
-      "condition": "used",
-      "price": 47888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2019 Toyota Camry LE LEATHER | SUNROOFin Mission",
       "vin": "4T1B11HK8KU750349",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/7841dd7e6b1c.html",
@@ -994,39 +1075,6 @@
       "model": "Camry",
       "condition": "used",
       "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Toyota Camry ",
-      "vin": "4T1B11HK8KU750349",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/9f545427eb9a.html",
-      "year": 2019,
-      "make": "Toyota",
-      "model": "Camry",
-      "condition": "used",
-      "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Volkswagen Jetta ",
-      "vin": "3VWE57BU8KM011695",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/154a33fd1df7.html",
-      "year": 2019,
-      "make": "Volkswagen",
-      "model": "Jetta",
-      "condition": "used",
-      "price": 18888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 Ford Escape ",
-      "vin": "1FMCU9H67LUA03016",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f35b35702b16.html",
-      "year": 2020,
-      "make": "Ford",
-      "model": "Escape",
-      "condition": "used",
-      "price": 16800.0,
       "price_currency": "CAD"
     },
     {
@@ -1041,80 +1089,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Kia Forte5 ",
-      "vin": "KNAF55AC7L5052862",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b2be628b2bc0.html",
-      "year": 2020,
-      "make": "Kia",
-      "model": "Forte5",
-      "condition": "used",
-      "price": 17555.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2020 RAM 3500 ",
-      "vin": "3C63R3JL7LG278527",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/902f887edefa.html",
-      "year": 2020,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "used",
-      "price": 73800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 GMC Sierra 3500 ",
-      "vin": "1GT49WEY3MF155234",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/50bfa4bbf2d3.html",
-      "year": 2021,
-      "make": "GMC",
-      "model": "Sierra 3500",
-      "condition": "used",
-      "price": 68800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Honda Civic ",
-      "vin": "2HGFC2F59MH016748",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/6c17419772c9.html",
-      "year": 2021,
-      "make": "Honda",
-      "model": "Civic",
-      "condition": "used",
-      "price": 24888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Honda Civic Sedan ",
-      "vin": "2HGFC2F72MH017368",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/661c67111e8e.html",
-      "year": 2021,
-      "make": "Honda",
-      "model": "Civic Sedan",
-      "condition": "used",
-      "price": 21888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Hyundai Venue Preferred IVT - Heated Seats - $128 B/Win Mission",
+      "name": "2021 Hyundai Venue Preferred IVT - Heated Seats - $121 B/Win Mission",
       "vin": "KMHRC8A32MU094818",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/233d17e4bc5f.html",
       "year": 2021,
       "make": "Hyundai",
       "model": "Venue",
       "condition": "used",
-      "price": 17888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Hyundai Venue ",
-      "vin": "KMHRC8A32MU094818",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b5a9ebd897b9.html",
-      "year": 2021,
-      "make": "Hyundai",
-      "model": "Venue",
-      "condition": "used",
-      "price": 17888.0,
+      "price": 16888.0,
       "price_currency": "CAD"
     },
     {
@@ -1131,45 +1113,12 @@
     {
       "name": "2021 Kia Seltos ",
       "vin": "KNDEUCAA5M7221853",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/d9452bd938b9.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "used",
-      "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Kia Seltos ",
-      "vin": "KNDEUCAA5M7221853",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/d9452bd938b9.html",
       "year": 2021,
       "make": "Kia",
       "model": "Seltos",
       "condition": "new",
       "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Lexus NX ",
-      "vin": "JTJGARDZ2M5024797",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/4557ee18c831.html",
-      "year": 2021,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "used",
-      "price": 27888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Nissan Qashqai ",
-      "vin": "JN1BJ1BW5MW448771",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/0794473dc4dd.html",
-      "year": 2021,
-      "make": "Nissan",
-      "model": "Qashqai",
-      "condition": "used",
-      "price": 22888.0,
       "price_currency": "CAD"
     },
     {
@@ -1228,17 +1177,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Hyundai Elantra ",
-      "vin": "KMHLM4AG6NU258989",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/ab27bae5ee45.html",
-      "year": 2022,
-      "make": "Hyundai",
-      "model": "Elantra",
-      "condition": "used",
-      "price": 19888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Jeep Grand Cherokee 4xe ",
       "vin": "1C4RJYD64N8735252",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/5cacf34c701b.html",
@@ -1247,17 +1185,6 @@
       "model": "Grand Cherokee",
       "condition": "used",
       "price": 34888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Jeep Grand Cherokee L ",
-      "vin": "1C4RJKDT5N8509398",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/d548ba494ffc.html",
-      "year": 2022,
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "condition": "used",
-      "price": 39888.0,
       "price_currency": "CAD"
     },
     {
@@ -1270,26 +1197,6 @@
       "condition": "used",
       "price": 69988.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "2022 Lexus NX ",
-      "vin": "2T2GKCEZ3NC006627",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/9f320094b347.html",
-      "year": 2022,
-      "make": "Lexus",
-      "model": "NX",
-      "condition": "used",
-      "price": 45888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2022 RAM 1500 Classic ",
-      "vin": "1C6RR7FGXNS245353",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/85fd029de870.html",
-      "year": 2022,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used"
     },
     {
       "name": "2023 Chevrolet Express Cargo Van ",
@@ -1517,24 +1424,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Chevrolet Malibu 1LT - Aluminum Wheels - Android Autoin Mission",
-      "vin": "1G1ZD5STXRF238134",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/446fb409ada5.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "used"
-    },
-    {
-      "name": "2024 Chevrolet Malibu ",
-      "vin": "1G1ZD5STXRF238134",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/a623a2198cb0.html",
-      "year": 2024,
-      "make": "Chevrolet",
-      "model": "Malibu",
-      "condition": "used"
-    },
-    {
       "name": "2024 Dodge Hornet ",
       "vin": "ZACPDFCW0R3A19071",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/ecc839c12d28.html",
@@ -1565,17 +1454,6 @@
       "model": "Hornet",
       "condition": "new",
       "price": 30888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Ford Bronco ",
-      "vin": "1FMDE8BHXRLA78958",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/c73731a0af9b.html",
-      "year": 2024,
-      "make": "Ford",
-      "model": "Bronco",
-      "condition": "used",
-      "price": 52800.0,
       "price_currency": "CAD"
     },
     {
@@ -1678,15 +1556,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Land Rover Range Rover Sport P400 Dynamic SEin Mission",
-      "vin": "SAL1L9FU6RA419268",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/6cda9f6228a5.html",
-      "year": 2024,
-      "make": "Land",
-      "model": "Rover Range Rover Sport P400 Dynamic SEin Mission",
-      "condition": "used"
-    },
-    {
       "name": "2024 Lexus RX ",
       "vin": "2T2BAMCA2RC063195",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/466fb29b4e61.html",
@@ -1698,25 +1567,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-5 ",
-      "vin": "JM3KFBBL4R0437806",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/2e0283b7c323.html",
+      "name": "2024 Mitsubishi Mirage ES - Bluetooth - Rear Camerain Mission",
+      "vin": "ML32AUHJ6RH038926",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/618794de56d7.html",
       "year": 2024,
-      "make": "Mazda",
-      "model": "CX-5",
+      "make": "Mitsubishi",
+      "model": "Mirage",
       "condition": "used",
-      "price": 30888.0,
+      "price": 16888.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda3 GXX - Heated Seats - Apple CarPlayin Mission",
-      "vin": "JM1BPABM9R1651323",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/0336c79bf1c1.html",
+      "name": "2024 Mitsubishi Mirage BASE - Low Mileagein Mission",
+      "vin": "ML32AUHJ7RH016661",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/82fcaa61eeb9.html",
       "year": 2024,
-      "make": "Mazda3",
-      "model": "GXX - Heated Seats - Apple CarPlayin Mission",
+      "make": "Mitsubishi",
+      "model": "Mirage",
       "condition": "used",
-      "price": 22888.0,
+      "price": 16588.0,
       "price_currency": "CAD"
     },
     {
@@ -1750,6 +1619,28 @@
       "model": "Sentra",
       "condition": "used",
       "price": 21888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Versa SV - Heated Seats - Apple CarPlayin Mission",
+      "vin": "3N1CN8EV2RL884463",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/9169cc760ae4.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Versa",
+      "condition": "used",
+      "price": 19888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Nissan Versa SV - Heated Seats - Apple CarPlayin Mission",
+      "vin": "3N1CN8EV5RL852106",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/3698aa6d20bf.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Versa",
+      "condition": "used",
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
@@ -1797,28 +1688,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 RAM 1500 Classic ",
-      "vin": "1C6RR7KT7RS196945",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b2f2dd4796c3.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "1500 Classic",
-      "condition": "used",
-      "price": 35888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 RAM 2500 ",
-      "vin": "3C6UR4DJ7RG113736",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/92e670000d39.html",
-      "year": 2024,
-      "make": "RAM",
-      "model": "2500",
-      "condition": "used",
-      "price": 46888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 RAM 3500 ",
       "vin": "3C63R2HL2RG380214",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/2428b678ec2a.html",
@@ -1863,17 +1732,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Toyota Corolla ",
-      "vin": "5YFB4MDE7RP164018",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/a1c5a99c6ecf.html",
-      "year": 2024,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "used",
-      "price": 26888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Toyota Corolla Hatchback ",
       "vin": "JTNK4MBE0R3231114",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/421e0780451b.html",
@@ -1915,17 +1773,6 @@
       "model": "RAV4",
       "condition": "new",
       "price": 32888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Volkswagen Taos Comfortline - Heated Seatsin Mission",
-      "vin": "3VVEX7B26RM015414",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/65925939216c.html",
-      "year": 2024,
-      "make": "Volkswagen",
-      "model": "Taos",
-      "condition": "used",
-      "price": 24888.0,
       "price_currency": "CAD"
     },
     {
@@ -1995,17 +1842,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 BMW 2 Series ",
-      "vin": "WBA23GG04S7T51547",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/1403443d85f7.html",
-      "year": 2025,
-      "make": "BMW",
-      "model": "2 Series",
-      "condition": "used",
-      "price": 37888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 BMW 3 Series ",
       "vin": "3MW89CW04S8F71224",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/5356cea5e215.html",
@@ -2025,17 +1861,6 @@
       "model": "Pacifica",
       "condition": "used",
       "price": 52888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Dodge Durango ",
-      "vin": "1C4RDJDG4SC540350",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/282b735f3e50.html",
-      "year": 2025,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "used",
-      "price": 42888.0,
       "price_currency": "CAD"
     },
     {
@@ -2136,17 +1961,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mitsubishi RVR ES AWC 2.0L | SE | 4WD | CARPLAYin Mission",
-      "vin": "JA4AJUAUXSU605238",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/becaadbbcf4b.html",
-      "year": 2025,
-      "make": "Mitsubishi",
-      "model": "RVR",
-      "condition": "used",
-      "price": 25888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mitsubishi RVR ES AWC BLIND SPOT | AWC | CARPLAYin Mission",
       "vin": "JA4AJUAU3SU605209",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/872b2ac8f949.html",
@@ -2155,6 +1969,28 @@
       "model": "RVR",
       "condition": "used",
       "price": 25888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mitsubishi RVR ES AWC 4WD 8'' TOUCH SCREEN HTD SEATSin Mission",
+      "vin": "JA4AJUAU0SU605295",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/e1329b217220.html",
+      "year": 2025,
+      "make": "Mitsubishi",
+      "model": "RVR ES AWC 4WD 8'' TOUCH SCREEN HTD SEATSin Mission",
+      "condition": "used",
+      "price": 23888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mitsubishi RVR ES AWC - Heated Seats - Apple CarPlayin Mission",
+      "vin": "JA4AJUAU0SU605233",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f4f47f7f0e16.html",
+      "year": 2025,
+      "make": "Mitsubishi",
+      "model": "RVR",
+      "condition": "used",
+      "price": 23888.0,
       "price_currency": "CAD"
     },
     {
@@ -2181,14 +2017,12 @@
     },
     {
       "name": "2025 Mitsubishi RVR ES AWC - Heated Seats - Apple CarPlayin Mission",
-      "vin": "JA4AJUAU8SU605285",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/c705f8600bb4.html",
+      "vin": "JA4AJUAU2SU605217",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f7266dcbd477.html",
       "year": 2025,
       "make": "Mitsubishi",
       "model": "RVR",
-      "condition": "used",
-      "price": 24888.0,
-      "price_currency": "CAD"
+      "condition": "used"
     },
     {
       "name": "2025 Mitsubishi RVR ",
@@ -2257,17 +2091,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Nissan Versa S LOW KM | BACKUP CAM | CARPLAYin Mission",
-      "vin": "3N1CN8DV9SL810075",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/f4d03d8e66ee.html",
-      "year": 2025,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "used",
-      "price": 24888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Nissan Versa ",
       "vin": "3N1CN8DV9SL810075",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/2c4b35e1368e.html",
@@ -2332,6 +2155,42 @@
       "condition": "used",
       "price": 30555.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline - Remote Startin Mission",
+      "vin": "3VVUC7B28SM062389",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/97a0b5cc5c5f.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline - Remote Startin Mission",
+      "vin": "3VVUC7B2XSM069358",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/0c5deb9a5a4a.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline - Remote Startin Mission",
+      "vin": "3VVUC7B26SM073018",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/a86ae2f77711.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
+    },
+    {
+      "name": "2025 Volkswagen Taos Comfortline - Remote Startin Mission",
+      "vin": "3VVUC7B22SM073050",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/231d9ec91b72.html",
+      "year": 2025,
+      "make": "Volkswagen",
+      "model": "Taos",
+      "condition": "used"
     },
     {
       "name": "2025 Volkswagen Taos ",
@@ -2614,17 +2473,6 @@
       "model": "Odyssey",
       "condition": "used",
       "price": 59288.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Hyundai Santa Fe Hybrid ",
-      "vin": "KM8P2DG17TU173571",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/08a4fb0b1344.html",
-      "year": 2026,
-      "make": "Hyundai",
-      "model": "Santa Fe Hybrid",
-      "condition": "used",
-      "price": 42800.0,
       "price_currency": "CAD"
     },
     {
@@ -3200,6 +3048,15 @@
       "condition": "new",
       "price": 68210.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Volkswagen Tiguan Comfortline - Power Liftgatein Mission",
+      "vin": "3VVER7RM0TM074032",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b23c6a49ac80.html",
+      "year": 2026,
+      "make": "Volkswagen",
+      "model": "Tiguan",
+      "condition": "used"
     },
     {
       "name": "2027 Chrysler Grand Caravan ",
