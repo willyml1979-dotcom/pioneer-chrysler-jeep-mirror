@@ -1,7 +1,7 @@
 {
   "dealership": "Pioneer Chrysler Jeep",
-  "generated_at": "2026-12-10T18:57:43",
-  "vehicle_count": 334,
+  "generated_at": "2026-12-10T19:02:46",
+  "vehicle_count": 335,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -875,6 +875,22 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Jeep Grand Cherokee L 2027 for salein Mission",
+      "vin": "1C4RJKAR3V8193248",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/b8c81f2f3ed0.html",
+      "condition": "new",
+      "price": 80120.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2027 for salein Mission",
+      "vin": "1C4PJXDN1VW616370",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/585a78e90439.html",
+      "condition": "new",
+      "price": 63820.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "RAM 1500 2027 for salein Mission",
       "vin": "3C6RRFGG4V4502623",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/8dcdf38371d4.html",
@@ -888,6 +904,94 @@
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/6f56bbe8fedf.html",
       "condition": "new",
       "price": 92650.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Kia Seltos 2021 for salein Mission",
+      "vin": "KNDEUCAA5M7221853",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/d9452bd938b9.html",
+      "condition": "new",
+      "price": 23888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM ProMaster Cargo Van 2021 for salein Mission",
+      "vin": "3C6LRVDG1ME523216",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/597432e0d31e.html",
+      "condition": "new",
+      "price": 35888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Porsche Macan 2023 for salein Mission",
+      "vin": "WP1AA2A54PLB21547",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/2c13cdf9c475.html",
+      "condition": "new",
+      "price": 57888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 1500 2023 for salein Mission",
+      "vin": "1C6SRFJT0PN601942",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/c71d875548a7.html",
+      "condition": "new",
+      "price": 53750.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "RAM 3500 2023 for salein Mission",
+      "vin": "3C63R3EL2PG596460",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/352301b2223f.html",
+      "condition": "new",
+      "price": 84995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge 2024 for salein Mission",
+      "vin": "ZACPDFCW8R3A18993",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/4ffaf85f2d21.html",
+      "condition": "new",
+      "price": 29888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Dodge Hornet 2024 for salein Mission",
+      "vin": "ZACPDFCW8R3A18993",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/ecc839c12d28.html",
+      "condition": "new",
+      "price": 29888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Grand Cherokee L 2024 for salein Mission",
+      "vin": "1C4RJKBGXR8579250",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/08f6f776bdff.html",
+      "condition": "new",
+      "price": 55888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Jeep Wrangler 2024 for salein Mission",
+      "vin": "1C4PJXEN2RW183484",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/853081b6a67d.html",
+      "condition": "new",
+      "price": 42888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Sentra 2024 for salein Mission",
+      "vin": "3N1AB8BV9RY334488",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/9eae404a2657.html",
+      "condition": "new",
+      "price": 21888.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Versa 2024 for salein Mission",
+      "vin": "3N1CN8EV5RL852106",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/f58abf0e8713.html",
+      "condition": "new",
+      "price": 19888.0,
       "price_currency": "CAD"
     },
     {
@@ -1111,17 +1215,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Seltos ",
-      "vin": "KNDEUCAA5M7221853",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/d9452bd938b9.html",
-      "year": 2021,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 20888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2021 RAM 1500 Classic ",
       "vin": "3C6RR7KT0MG615931",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/8732f481728e.html",
@@ -1152,17 +1245,6 @@
       "model": "Promaster City",
       "condition": "used",
       "price": 22888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 RAM ProMaster Cargo Van ",
-      "vin": "3C6LRVDG1ME523216",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/597432e0d31e.html",
-      "year": 2021,
-      "make": "RAM",
-      "model": "ProMaster",
-      "condition": "new",
-      "price": 31888.0,
       "price_currency": "CAD"
     },
     {
@@ -1208,15 +1290,6 @@
       "condition": "used",
       "price": 33850.0,
       "price_currency": "CAD"
-    },
-    {
-      "name": "New 2023 Dodge Durango R/T - Navigation - Apple CarPlayin Mission",
-      "vin": "1C4SDJCT6PC567685",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/f412b80dd55b.html",
-      "year": 2023,
-      "make": "Dodge",
-      "model": "Durango",
-      "condition": "new"
     },
     {
       "name": "2023 Ford F-150 ",
@@ -1281,17 +1354,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Porsche Macan ",
-      "vin": "WP1AA2A54PLB21547",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/2c13cdf9c475.html",
-      "year": 2023,
-      "make": "Porsche",
-      "model": "Macan",
-      "condition": "new",
-      "price": 55888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 RAM 1500 ",
       "vin": "1C6SRFJT2PN660765",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/c71d875548a7.html",
@@ -1325,17 +1387,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 ",
-      "vin": "1C6SRFJT2PN660765",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/c71d875548a7.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "1500",
-      "condition": "new",
-      "price": 48888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2023 RAM 1500 Classic ",
       "vin": "1C6RR7KG8PS588154",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/5961ef5561e2.html",
@@ -1344,17 +1395,6 @@
       "model": "1500 Classic",
       "condition": "new",
       "price": 37888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 RAM 3500 ",
-      "vin": "3C63R3EL7PG596440",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/352301b2223f.html",
-      "year": 2023,
-      "make": "RAM",
-      "model": "3500",
-      "condition": "new",
-      "price": 67800.0,
       "price_currency": "CAD"
     },
     {
@@ -1435,28 +1475,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Dodge Charger Daytona ",
-      "vin": "2C3CDBCK2RR203733",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/4ffaf85f2d21.html",
-      "year": 2024,
-      "make": "Dodge",
-      "model": "Charger",
-      "condition": "new",
-      "price": 56888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Dodge Hornet ",
-      "vin": "ZACPDFCW0R3A19071",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/ecc839c12d28.html",
-      "year": 2024,
-      "make": "Dodge",
-      "model": "Hornet",
-      "condition": "new",
-      "price": 30888.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Ford F-350 ",
       "vin": "1FT8W3BT3REC82189",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/used/b977b1b46299.html",
@@ -1509,28 +1527,6 @@
       "model": "Wrangler",
       "condition": "used",
       "price": 43800.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Jeep Grand Cherokee L ",
-      "vin": "1C4RJKBGXR8579250",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/08f6f776bdff.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Grand Cherokee L",
-      "condition": "new",
-      "price": 55888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Jeep Wrangler ",
-      "vin": "1C4PJXAN8RW183477",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/853081b6a67d.html",
-      "year": 2024,
-      "make": "Jeep",
-      "model": "Wrangler",
-      "condition": "new",
-      "price": 44888.0,
       "price_currency": "CAD"
     },
     {
@@ -1641,39 +1637,6 @@
       "model": "Versa",
       "condition": "used",
       "price": 19888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Rogue ",
-      "vin": "JN8BT3CB5RW178192",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/d56912fa0d36.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Rogue",
-      "condition": "new",
-      "price": 26888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Sentra ",
-      "vin": "3N1AB8BV9RY334488",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/9eae404a2657.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Sentra",
-      "condition": "new",
-      "price": 21888.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Nissan Versa ",
-      "vin": "3N1CN8EV2RL852466",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/f58abf0e8713.html",
-      "year": 2024,
-      "make": "Nissan",
-      "model": "Versa",
-      "condition": "new",
-      "price": 17888.0,
       "price_currency": "CAD"
     },
     {
@@ -2660,6 +2623,17 @@
     },
     {
       "name": "New 2026 Jeep Cherokee Laredo - Heated Seats - Remote Start -in Mission",
+      "vin": "3C4PJMB2XTT262939",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/0657c9becbfb.html",
+      "year": 2026,
+      "make": "Jeep",
+      "model": "Cherokee",
+      "condition": "new",
+      "price": 48180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Jeep Cherokee Laredo - Heated Seats - Remote Start -in Mission",
       "vin": "3C4PJMB25TT217049",
       "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/cc3ed57b09e6.html",
       "year": 2026,
@@ -2835,14 +2809,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Jeep Compass Sport - Heated Seats - LED Lights - $215 B/Win Mission",
-      "vin": "3C4NJDAN8TT216626",
-      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/5130a02dbed9.html",
+      "name": "New 2026 Jeep Compass Sport - Heated Seats - LED Lights - $218 B/Win Mission",
+      "vin": "3C4NJDAN4TT153234",
+      "url": "https://willyml1979-dotcom.github.io/pioneer-chrysler-jeep-mirror/new/debb28f85d27.html",
       "year": 2026,
       "make": "Jeep",
       "model": "Compass",
       "condition": "new",
-      "price": 34495.0,
+      "price": 37490.0,
       "price_currency": "CAD"
     },
     {
